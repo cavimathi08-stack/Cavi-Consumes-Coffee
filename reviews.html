@@ -69,6 +69,30 @@
         <section class="reviews">
             <div class="container">
                 <h1 class="text-xl">My Cafe Reviews</h1>
+                
+                <!-- adding controls -->
+                 <div class="filter-bar">
+                    <!-- tabs -->
+                    <div class="filter-tabs">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="visited">Visited</button>
+                        <button type="button" class="filter-btn" data-filter="wishlist">Wishlist</button>
+                    </div>
+
+                    <!-- sort -->
+                     <div class="sort-control">
+                        <label for="sort-select">Sort by</label>
+                        <select id="sort-select">
+                            <option value="newest">Newest First</option>
+                            <option value="rating">Highest Rated</option>
+                            <option value="name">Name (A-Z)</option>
+                        </select>
+                     </div>
+
+
+                 </div>
+
+                <section id="cafe-list"></section>
                 <!-- form for adding more cafes -->
                 <form id= "cafe-form" class="card bg-lightish cafe-form">
                     <h2 class="text-md">Add a cafe</h2>
@@ -116,29 +140,6 @@
 
                     <button type = "submit" class = "btn btn-dark">Add cafe</button>
                 </form>
-                <!-- adding controls -->
-                 <div class="filter-bar">
-                    <!-- tabs -->
-                    <div class="filter-tabs">
-                        <button type="button" class="filter-btn active" data-filter="all">All</button>
-                        <button type="button" class="filter-btn" data-filter="visited">Visited</button>
-                        <button type="button" class="filter-btn" data-filter="wishlist">Wishlist</button>
-                    </div>
-
-                    <!-- sort -->
-                     <div class="sort-control">
-                        <label for="sort-select">Sort by</label>
-                        <select id="sort-select">
-                            <option value="newest">Newest First</option>
-                            <option value="rating">Highest Rated</option>
-                            <option value="name">Name (A-Z)</option>
-                        </select>
-                     </div>
-
-
-                 </div>
-
-                <section id="cafe-list"></section>
             </div>
         </section>
 
@@ -151,7 +152,7 @@
                             <img src="images/ccclogo.png" alt="logo">
                         </a>
                         <div class="card">
-                            <h4 class="subscribe to newsletter"></h4>
+                            <h4>Subscribe to my newsletter</h4>
                             <p class="text-sm">
                                 get updated everytime I post a review!
                             </p>

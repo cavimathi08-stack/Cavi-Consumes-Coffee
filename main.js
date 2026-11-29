@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
     let currentSort = 'newest';
 
     function starsHTML(rating){
-        if (rating == 0) return '<span class="no-rating">Not rated yet</span>';    
+        if (rating === 0) return '<span class="no-rating">Not rated yet</span>';    
         let stars = '';
         for (let i = 1; i<=5; i++){
             if (i<=rating){
@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
             id: Date.now(), // use a unique number
             name: document.getElementById('cafe-name').value.trim(),
             drink: document.getElementById('cafe-drink').value.trim(),
-            status: document.getElementById('cafe-status').value.trim(),
+            status: document.getElementById('cafe-status').value,
             rating: Number(document.getElementById('cafe-rating').value),
             lat: Number(document.getElementById('cafe-lat').value),
             lng: Number(document.getElementById('cafe-lng').value),

@@ -181,7 +181,35 @@ img{
     margin-right: 10px;
 }
 
+.order .card{
+    position: relative;
+}
 
+.order .doodle {
+    position: absolute;
+    top: 50%; /* halfway down the card */
+    width: 160px;
+    height: auto;
+    transform: translateY(-50%);
+    animation: doodle-wiggle 1s step-end infinite;
+}
+
+.order .doodle-left{
+    right: calc(100% + 75px); /* right edge is 75px away from card LS*/
+}
+
+.order .doodle-right{
+    left: calc(100% + 75px);   /* left edge is 75px away from card RS*/
+}
+
+.order .doodle-delay{
+    animation-delay: 0.5s;
+}
+
+@keyframes doodle-wiggle{
+    0% { transform: translateY(-50%) scaleX(1); } /* normal */
+    50% { transform: translateY(-50%) scaleX(-1); } /* mirrored */
+} /* keeps centered */
 
 /* FAQ */
 .faq {
